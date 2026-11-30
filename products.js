@@ -91,7 +91,7 @@ const PRODUCTS = [
     note: "55 printable puzzles (ages 4–10) or 33-puzzle paperback (ages 4–6)",
     type: "digital",
     image: "https://m.media-amazon.com/images/I/61QtcFwQAvL._SL600_.jpg",
-    price: "From $1.49",
+    price: "From $3.49",
     link: "https://www.etsy.com/listing/4626676092"
   },
   {
@@ -120,5 +120,23 @@ const PRODUCTS = [
     type: "printed",
     image: "https://m.media-amazon.com/images/I/61NLlwugPnL._SL600_.jpg",
     link: "https://www.amazon.com/dp/B0HS5851RD"
+  },
+  {
+    title: "Picture Sudoku for Kids: Cut & Glue Logic Game",
+    page: "picture-sudoku-for-kids/",
+    note: "55 cut & glue picture puzzles, fruits, animals & space, ages 4–10",
+    price: "$12.99",
+    type: "printed",
+    image: "https://m.media-amazon.com/images/I/51RrHI3YCFL._SL600_.jpg",
+    link: "https://www.amazon.com/dp/B0HT866XG6"
+  },
+  {
+    title: "Mystery Pixel Math: Multiplication & Division",
+    page: "mystery-pixel-math/",
+    note: "40 hidden pictures to color with × and ÷ facts, ages 8–11",
+    price: "$9.99",
+    type: "printed",
+    image: "https://m.media-amazon.com/images/I/61PLarKxRyL._SL600_.jpg",
+    link: "https://www.amazon.com/dp/B0HT88XQVL"
   }
 ];
