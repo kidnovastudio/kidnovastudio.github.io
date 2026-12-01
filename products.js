@@ -138,5 +138,23 @@ const PRODUCTS = [
     type: "printed",
     image: "https://m.media-amazon.com/images/I/61PLarKxRyL._SL600_.jpg",
     link: "https://www.amazon.com/dp/B0HT88XQVL"
+  },
+  {
+    title: "Mystery Pixel Math: Numbers 1 to 9",
+    page: "mystery-pixel-math/",
+    note: "40 hidden pictures to color with numbers 1–9, ages 3–5",
+    price: "$9.99",
+    type: "printed",
+    image: "https://m.media-amazon.com/images/I/61YHdZLTynL._SL600_.jpg",
+    link: "https://www.amazon.com/dp/B0HT3FG66F"
+  },
+  {
+    title: "Mystery Pixel Math: Addition & Subtraction",
+    page: "mystery-pixel-math/",
+    note: "40 hidden pictures to color with + and − within 20, ages 6–8",
+    price: "$9.99",
+    type: "printed",
+    image: "https://m.media-amazon.com/images/I/61aFHgDnX-L._SL600_.jpg",
+    link: "https://www.amazon.com/dp/B0HT3JBJ1R"
   }
 ];
