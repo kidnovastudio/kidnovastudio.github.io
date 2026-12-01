@@ -46,7 +46,7 @@ const PRODUCTS = [
     note: "Teach saving habits with a pocket-money adventure",
     type: "digital",
     image: "https://i.etsystatic.com/47663208/r/il/c48a0f/8758275007/il_794xN.8758275007_aazb.jpg",
-    price: "$3.99",
+    price: "$1.49",
     link: "https://www.etsy.com/listing/4557424901/explorers-savings-tracker-printable-kids"
   },
   {
