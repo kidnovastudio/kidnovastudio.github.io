@@ -23,6 +23,15 @@ const PRODUCTS = [
     link: "https://kidnova.gumroad.com/l/premium-games"
   },
   {
+    title: "Ramadan Activity Book for Kids – 30 Day Journal (English & Arabic)",
+    page: "ramadan-activity-book-for-kids/",
+    note: "Fasting & prayer tracker, good deeds, coloring and Eid fun, ages 4–9",
+    type: "digital",
+    image: "images/ramadan-activity-book-english.jpg",
+    price: "$3.99",
+    link: "https://www.etsy.com/listing/4629581467"
+  },
+  {
     title: "Mystery Pixel Math – Color by Number Bundle (3 Levels)",
     page: "mystery-pixel-math/",
     note: "120 mystery pixel pictures: numbers, + −, × ÷",
